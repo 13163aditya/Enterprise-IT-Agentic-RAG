@@ -1,1 +1,1 @@
-# IT-Support-Agentic-RAG-Copilot
+# Enterprise-IT-Agentic-RAG
